@@ -1,0 +1,66 @@
+Build the header builder data model and admin drag & drop UI.
+
+Requirements:
+- Create CPT neo_header
+- Only users with edit_theme_options can manage builders
+- Builder data stored in post meta _neo_builder_data
+- Builder conditions stored in post meta _neo_builder_conditions
+- Builder settings stored in post meta _neo_builder_settings
+- Use JSON structure with rows, columns, elements, settings
+- Sanitize and validate builder data recursively
+- Support devices:
+  - desktop
+  - tablet
+  - mobile
+- Support rows:
+  - top
+  - main
+  - bottom
+  - mobile
+- Support drag & drop using WordPress core jQuery and jQuery UI Sortable in admin only
+- Do not use jQuery 4 in admin
+- Support adding, removing, duplicating, moving, and editing elements
+- Support element settings modal
+- Support builder preview link with nonce
+- Support builder status publish/draft
+- Support builder duplicate
+- Support builder conditions UI:
+  - entire site
+  - front page
+  - blog page
+  - singular post/page
+  - post type
+  - archive
+  - taxonomy
+  - search
+  - 404
+  - WooCommerce shop/product/cart/checkout/account if Woo enabled
+- Create element registry with filter neomorph/builder/header/elements
+- Initial header elements:
+  - logo
+  - site title/tagline
+  - menu
+  - button
+  - icon
+  - search toggle
+  - social icons
+  - text/HTML
+  - spacer
+  - divider
+  - dark mode toggle
+  - widget area
+  - WooCommerce cart if Woo enabled
+  - WooCommerce account link if Woo enabled
+- Create admin JS templates using wp.template or equivalent
+- Create admin CSS in neomorphic style
+- All admin AJAX/REST actions must verify nonce and capabilities
+- Document builder JSON schema in docs/builder-schema.md
+
+Do not build frontend rendering yet unless required for preview.
+
+At the end provide:
+- Changed files
+- Builder schema documentation
+- Admin UI test checklist
+- Security checklist
+- Feature matrix update

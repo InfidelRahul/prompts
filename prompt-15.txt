@@ -1,0 +1,35 @@
+Build the frontend renderer for the header builder.
+
+Requirements:
+- Render selected header based on:
+  1. per-page meta custom header
+  2. builder conditions
+  3. global default header from Redux
+- Render rows, columns, and elements server-side
+- Create PHP renderer classes:
+  - Header_Renderer
+  - Header_Row
+  - Header_Column
+  - Header_Element base
+  - individual element classes
+- Support responsive visibility settings
+- Support sticky header settings
+- Support transparent header settings
+- Support header shadow and container width settings
+- Support mobile drawer generated from mobile row or fallback primary menu
+- Support accessible keyboard navigation
+- Support WooCommerce elements only when WooCommerce is enabled
+- Support dark mode toggle element
+- Support search toggle using existing search component
+- Support cart element with count placeholder for future fragments
+- Cache rendered header output using transients where safe
+- Invalidate cache when builder post is saved
+- Do not render builder UI on frontend
+- Ensure no unauthorized data is exposed
+
+At the end provide:
+- Changed files
+- Condition resolution checklist
+- Rendering checklist
+- Cache invalidation checklist
+- Feature matrix update

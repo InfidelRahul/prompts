@@ -1,0 +1,48 @@
+Build the AJAX partial reload system.
+
+Requirements:
+- Create frontend JS router module using jQuery 4
+- Intercept internal same-origin links unless excluded
+- Skip:
+  - admin links
+  - logout links
+  - file downloads
+  - external links
+  - links with data-neo-no-ajax
+  - links with target _blank
+  - cart/checkout/account if caching or Woo state requires full load unless safe
+- Use History API pushState and popstate
+- Request page fragments from WordPress using a safe render endpoint or internal query var
+- Server must return JSON envelope:
+  - success
+  - url
+  - title
+  - fragments object with selector => HTML
+  - bodyClass
+  - scrollTo
+  - cacheable
+- Replace only fragments:
+  - #neo-main
+  - #neo-comments
+  - pagination wrappers
+  - title bar if needed
+- Update document.title
+- Update body classes
+- Update canonical URL if appropriate
+- Restore scroll position on popstate
+- Show loading indicator
+- Reinitialize UI modules after replacement using neo:ajax:after
+- Cleanup old listeners before replacement using neo:ajax:before
+- Provide full-page fallback if AJAX fails
+- Support AJAX pagination
+- Support AJAX search results
+- Support AJAX comment wrappers from Prompt 21
+- Do not execute arbitrary returned scripts unless explicitly safe and necessary
+- Document events and JSON envelope in docs/ajax-events.md and docs/rest-api.md
+
+At the end provide:
+- Changed files
+- AJAX flow checklist
+- Back/forward browser test checklist
+- Fallback checklist
+- Feature matrix update

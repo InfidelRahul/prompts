@@ -1,0 +1,43 @@
+Using the approved Project Constitution, build the theme skeleton only.
+
+Create the base WordPress theme files and architecture.
+
+Requirements:
+- style.css with full theme header
+- functions.php that only loads the bootstrap file
+- index.php fallback
+- theme.json for hybrid theme support
+- PHP autoloader for namespace Neomorph mapped to inc/
+- inc/Bootstrap.php or equivalent kernel class
+- Module architecture where each feature is a class with a register method
+- Helper functions file with neomorph() container accessor and basic helpers
+- Theme setup module:
+  - load_theme_textdomain
+  - add_theme_support title-tag
+  - add_theme_support post-thumbnails
+  - add_theme_support custom-logo
+  - add_theme_support automatic-feed-links
+  - add_theme_support html5
+  - add_theme_support responsive-embeds
+  - add_theme_support align-wide
+  - add_theme_support wp-block-styles
+  - add_theme_support editor-styles
+  - add_theme_support appearance-tools if appropriate
+  - register nav menus: primary, footer, mobile, social
+  - add image sizes for cards, hero, product, thumbnail
+- Basic docs files:
+  - docs/feature-matrix.md
+  - docs/file-manifest.md
+  - docs/assumptions.md
+  - docs/changelog.md
+- .gitignore
+- .editorconfig
+- README.md placeholder with future installation instructions
+
+Do not implement Redux, builders, AJAX, WooCommerce, dark mode, or frontend editing yet.
+
+At the end provide:
+- Changed files
+- Feature matrix update
+- Manual test checklist
+- Next prompt readiness

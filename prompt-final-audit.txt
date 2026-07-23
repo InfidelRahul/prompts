@@ -1,0 +1,47 @@
+Perform a full final audit of the Neomorph theme against the Project Constitution and feature matrix.
+
+Check every feature below and report missing, incomplete, or unsafe parts:
+
+1. Neomorphic design system
+2. Redux plugin dependency and fallback
+3. Redux option sections
+4. Dynamic CSS engine
+5. jQuery 4 frontend-only loading
+6. Bootstrap Icons only
+7. Core templates
+8. Page templates
+9. Page/post meta overrides
+10. Custom sidebars
+11. Header builder data model
+12. Header builder admin UI
+13. Header builder frontend renderer
+14. Footer builder data model
+15. Footer builder admin UI
+16. Footer builder frontend renderer
+17. Dark mode
+18. Blog system
+19. WooCommerce enable/disable
+20. WooCommerce shop/product
+21. WooCommerce cart/checkout/account
+22. AJAX partial reload
+23. AJAX comments
+24. Frontend editing REST API
+25. Frontend editing UI
+26. TinyMCE mini/full
+27. Performance
+28. Security
+29. Accessibility
+30. RTL
+31. i18n
+32. Documentation
+33. Demo front page
+34. Release checklist
+
+For each item output:
+- Status: Done / Partial / Missing
+- Files responsible
+- Missing tasks
+- Risk level
+- Suggested fix prompt
+
+Do not write code in this audit unless a missing item is critical and I explicitly ask.

@@ -1,4 +1,1 @@
-```
-# Text prompt files
-prompt-*.txt
-```
+Nothing should be ignored based on the provided file changes. The added files are all PHP template files which appear to be source code for a WordPress theme or similar PHP application, not build artifacts, dependencies, or temporary files.

@@ -1,0 +1,73 @@
+Build the core WordPress template hierarchy and template parts.
+
+Required root templates:
+- header.php
+- footer.php
+- index.php
+- page.php
+- single.php
+- archive.php
+- category.php
+- tag.php
+- author.php
+- date.php
+- taxonomy.php
+- search.php
+- 404.php
+- comments.php
+- sidebar.php
+- searchform.php
+- front-page.php
+
+Required page templates:
+- templates/full-width.php
+- templates/landing.php
+- templates/left-sidebar.php
+- templates/right-sidebar.php
+- templates/blank.php
+
+Required template parts:
+- template-parts/header/site-header.php
+- template-parts/header/site-branding.php
+- template-parts/header/main-navigation.php
+- template-parts/header/mobile-drawer.php
+- template-parts/footer/site-footer.php
+- template-parts/footer/footer-widgets.php
+- template-parts/footer/footer-bottom.php
+- template-parts/content/content-card.php
+- template-parts/content/content-single.php
+- template-parts/content/content-page.php
+- template-parts/content/content-none.php
+- template-parts/content/post-meta.php
+- template-parts/content/entry-title.php
+- template-parts/content/featured-image.php
+- template-parts/navigation/pagination.php
+- template-parts/navigation/post-navigation.php
+- template-parts/navigation/breadcrumbs.php
+- template-parts/sidebar/sidebar.php
+- template-parts/comments/comments-list.php
+- template-parts/comments/comment-form.php
+- template-parts/components/title-bar.php
+
+Requirements:
+- Use get_template_part everywhere
+- Use semantic HTML
+- Use proper heading hierarchy
+- Use WordPress loop correctly
+- Use no query_posts
+- Use wp_reset_postdata where needed
+- Use accessible pagination
+- Use accessible breadcrumbs
+- Use skip link in header
+- Use wp_body_open
+- Use body_class and post_class
+- Prepare main content wrapper with id neo-main for future AJAX partial reload
+- Prepare comments wrapper with id neo-comments
+- Prepare pagination wrapper for AJAX replacement
+- Do not implement AJAX behavior yet
+
+At the end provide:
+- Changed files
+- Template hierarchy checklist
+- Accessibility checklist
+- Feature matrix update
