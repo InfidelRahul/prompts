@@ -1,0 +1,41 @@
+Build the page/post meta system.
+
+Requirements:
+- Create meta boxes for pages, posts, and public editable post types where appropriate
+- Use nonce verification
+- Use capability checks
+- Use register_post_meta with sanitize_callback where appropriate
+- Meta keys must be prefixed _neomorph_
+
+Fields:
+- layout template override
+- content width override
+- sidebar position
+- custom sidebar selection
+- header mode: global/custom
+- custom header selection
+- footer mode: global/custom
+- custom footer selection
+- title bar visibility
+- breadcrumb visibility
+- dark mode override: default/light/dark
+- AJAX override: default/enable/disable
+- frontend editing override: default/enable/disable
+- custom body class
+- custom CSS
+- custom JS
+- custom background override
+
+Requirements:
+- Custom CSS/JS meta fields must require unfiltered_html
+- Meta values must fallback to global Redux options when set to default
+- Create helper:
+  - neomorph_meta( $post_id, $key, $default = null )
+- Create UI that is clean and neomorphic in wp-admin but does not load jQuery 4 in admin
+- Document all meta keys in docs/page-meta.md
+
+At the end provide:
+- Changed files
+- Meta field documentation
+- Security checklist
+- Feature matrix update

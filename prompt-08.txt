@@ -1,0 +1,63 @@
+Implement Redux fields for header, footer, blog, page, and dark mode.
+
+Sections to complete:
+1. Header
+   - enable header builder
+   - default header
+   - sticky header toggle
+   - sticky behavior
+   - transparent header toggle
+   - mobile header behavior
+   - header shadow
+   - header container width
+
+2. Footer
+   - enable footer builder
+   - default footer
+   - footer widget columns
+   - copyright text
+   - social icons toggle
+   - footer shadow/radius overrides
+
+3. Blog
+   - archive layout
+   - post card style
+   - show/hide meta
+   - show/hide featured image
+   - excerpt length
+   - pagination style
+   - single post layout
+   - related posts toggle
+   - author box toggle
+   - comment style
+
+4. Page
+   - default page template
+   - default sidebar position
+   - title bar style
+   - breadcrumb override
+   - custom CSS/JS per page toggle
+
+5. Dark Mode
+   - enable dark mode
+   - default mode: light/dark/auto
+   - manual toggle visibility
+   - dark background
+   - dark surface
+   - dark text
+   - dark muted text
+   - dark shadow light
+   - dark shadow dark
+   - dark primary/accent overrides
+
+Requirements:
+- All fields sanitized
+- All defaults defined
+- All options documented
+- Header/footer options must prepare for builder but not implement builder UI yet
+
+At the end provide:
+- Changed files
+- Updated docs/options.md
+- Test checklist
+- Feature matrix update
