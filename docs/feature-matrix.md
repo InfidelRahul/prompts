@@ -15,7 +15,7 @@ This document tracks the implementation status of all Speedx theme features.
 |---------|--------|-------|
 | Theme Setup | ✅ | Basic WordPress theme support registered |
 | Asset Pipeline | ✅ | CSS/JS enqueuing configured |
-| Neomorphic Design System | ✅ | CSS variables and tokens defined |
+| Speedxic Design System | ✅ | CSS variables and tokens defined |
 | UI Component Library | ⏳ | To be built in future prompts |
 | Redux Integration | ⏳ | Planned for Redux prompt |
 | Dynamic CSS Engine | ⏳ | Will be built with Redux |
@@ -41,27 +41,27 @@ This document tracks the implementation status of all Speedx theme features.
 ## Module Status
 
 ### Modules Implemented
-- `Neomorph\Kernel` - Singleton kernel class
-- `Neomorph\Modules\Setup` - Theme setup and support
-- `Neomorph\Modules\Assets` - Asset management
-- `Neomorph\Modules\Design_System` - CSS tokens and variables
+- `Speedx\Kernel` - Singleton kernel class
+- `Speedx\Modules\Setup` - Theme setup and support
+- `Speedx\Modules\Assets` - Asset management
+- `Speedx\Modules\Design_System` - CSS tokens and variables
 
 ### Helpers Implemented
-- `neomorph()` - Get kernel instance
-- `neomorph_get_option()` - Get Redux option
-- `neomorph_get_meta()` - Get post meta
-- `neomorph_get_builder_meta()` - Get builder meta
-- `neomorph_is_redux_active()` - Check Redux status
-- `neomorph_is_woocommerce_enabled()` - Check WooCommerce status
-- `neomorph_get_version()` - Get theme version
-- `neomorph_get_dir()` - Get theme directory
-- `neomorph_get_uri()` - Get theme URI
-- `neomorph_get_textdomain()` - Get text domain
-- `neomorph_esc_html()` - Escape HTML
-- `neomorph_esc_attr()` - Escape attribute
-- `neomorph_esc_url()` - Escape URL
-- `neomorph__()` - Translate string
-- `neomorph_e()` - Translate and echo
+- `speedx()` - Get kernel instance
+- `speedx_get_option()` - Get Redux option
+- `speedx_get_meta()` - Get post meta
+- `speedx_get_builder_meta()` - Get builder meta
+- `speedx_is_redux_active()` - Check Redux status
+- `speedx_is_woocommerce_enabled()` - Check WooCommerce status
+- `speedx_get_version()` - Get theme version
+- `speedx_get_dir()` - Get theme directory
+- `speedx_get_uri()` - Get theme URI
+- `speedx_get_textdomain()` - Get text domain
+- `speedx_esc_html()` - Escape HTML
+- `speedx_esc_attr()` - Escape attribute
+- `speedx_esc_url()` - Escape URL
+- `speedx__()` - Translate string
+- `speedx_e()` - Translate and echo
 
 ## File Structure Status
 

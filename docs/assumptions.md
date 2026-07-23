@@ -15,7 +15,7 @@ This document lists all assumptions made during the development of the Speedx th
 1. **Redux Framework**: 
    - Assumed to be installed as a separate plugin
    - Theme checks for Redux availability and degrades gracefully if not present
-   - Redux opt_name will be `neomorph_options`
+   - Redux opt_name will be `speedx_options`
 
 2. **WooCommerce**:
    - Optional dependency
@@ -29,7 +29,7 @@ This document lists all assumptions made during the development of the Speedx th
 
 ## Design System
 
-1. **Neomorphic Design**: 
+1. **Speedxic Design**: 
    - Soft UI with raised and inset shadows
    - Light and dark mode support
    - CSS variables for all design tokens
@@ -44,16 +44,16 @@ This document lists all assumptions made during the development of the Speedx th
 
 ## Architecture
 
-1. **Namespace**: All PHP classes use `Neomorph\` namespace
+1. **Namespace**: All PHP classes use `Speedx\` namespace
 2. **Prefixes**:
-   - Functions: `neomorph_`
-   - CSS classes: `.neo-`
-   - Meta keys: `_neomorph_`
+   - Functions: `speedx_`
+   - CSS classes: `.sx-`
+   - Meta keys: `_speedx_`
    - Builder meta: `_neo_builder_`
-   - REST API: `neomorph/v1`
+   - REST API: `speedx/v1`
 
 3. **Module Pattern**: Each feature is a separate module class with `register()` method
-4. **Singleton Kernel**: Global access via `Neomorph\Kernel::get_instance()`
+4. **Singleton Kernel**: Global access via `Speedx\Kernel::get_instance()`
 
 ## Security
 
@@ -90,7 +90,7 @@ This document lists all assumptions made during the development of the Speedx th
 
 ## Internationalization
 
-1. **Text Domain**: `neomorph`
+1. **Text Domain**: `speedx`
 2. **Translation Ready**: All user-facing strings wrapped in translation functions
 3. **RTL Support**: Built-in RTL stylesheet support
 4. **Date/Time**: Uses WordPress locale settings
@@ -99,7 +99,7 @@ This document lists all assumptions made during the development of the Speedx th
 
 1. **Modern Browsers**: Chrome, Firefox, Safari, Edge (last 2 versions)
 2. **Mobile**: iOS Safari, Chrome for Android
-3. **Graceful Degradation**: Older browsers receive functional but non-neomorphic experience
+3. **Graceful Degradation**: Older browsers receive functional but non-speedx experience
 
 ## Development Workflow
 

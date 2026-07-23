@@ -8,7 +8,7 @@
  * @since 1.0.0
  */
 
-namespace Neomorph\Modules;
+namespace Speedx\Modules;
 
 // Prevent direct access.
 if ( ! defined( 'ABSPATH' ) ) {
@@ -36,7 +36,7 @@ class Setup {
 	 */
 	public function theme_setup() {
 		// Load text domain for translations.
-		load_theme_textdomain( 'neomorph', NEOMORPH_DIR . '/languages' );
+		load_theme_textdomain( 'speedx', SPEEDX_DIR . '/languages' );
 
 		// Add default posts feed links to <head>.
 		add_theme_support( 'automatic-feed-links' );
@@ -116,10 +116,10 @@ class Setup {
 	public function register_menus() {
 		register_nav_menus(
 			array(
-				'primary' => esc_html__( 'Primary Menu', 'neomorph' ),
-				'footer'  => esc_html__( 'Footer Menu', 'neomorph' ),
-				'mobile'  => esc_html__( 'Mobile Menu', 'neomorph' ),
-				'social'  => esc_html__( 'Social Links Menu', 'neomorph' ),
+				'primary' => esc_html__( 'Primary Menu', 'speedx' ),
+				'footer'  => esc_html__( 'Footer Menu', 'speedx' ),
+				'mobile'  => esc_html__( 'Mobile Menu', 'speedx' ),
+				'social'  => esc_html__( 'Social Links Menu', 'speedx' ),
 			)
 		);
 	}

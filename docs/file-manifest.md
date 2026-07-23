@@ -144,7 +144,7 @@ This document tracks all files in the Speedx theme and their purpose.
 
 | File | Purpose | Status |
 |------|---------|--------|
-| `languages/neomorph.pot` | Translation template | ⏳ Pending |
+| `languages/speedx.pot` | Translation template | ⏳ Pending |
 
 ---
 Last Updated: Prompt 02 - Skeleton Build

@@ -123,10 +123,10 @@
       "presets": []
     },
     "custom": {
-      "neomorphic": {
+      "speedx": {
         "shadows": {
-          "raised": "var(--neo-shadow-raised-md)",
-          "inset": "var(--neo-shadow-inset-md)"
+          "raised": "var(--sx-shadow-raised-md)",
+          "inset": "var(--sx-shadow-inset-md)"
         }
       }
     }
@@ -135,47 +135,47 @@
     "blocks": {
       "core/button": {
         "border": {
-          "radius": "var(--neo-radius-md)"
+          "radius": "var(--sx-radius-md)"
         },
-        "css": "&:hover { box-shadow: var(--neo-shadow-hover); }"
+        "css": "&:hover { box-shadow: var(--sx-shadow-hover); }"
       },
       "core/heading": {
         "typography": {
           "fontWeight": "600",
-          "lineHeight": "var(--neo-line-height-tight)"
+          "lineHeight": "var(--sx-line-height-tight)"
         }
       },
       "core/image": {
         "border": {
-          "radius": "var(--neo-radius-lg)"
+          "radius": "var(--sx-radius-lg)"
         }
       }
     },
     "elements": {
       "button": {
         "border": {
-          "radius": "var(--neo-radius-md)"
+          "radius": "var(--sx-radius-md)"
         }
       },
       "link": {
         "color": {
-          "text": "var(--neo-primary)"
+          "text": "var(--sx-primary)"
         },
         ":hover": {
           "color": {
-            "text": "var(--neo-primary-hover)"
+            "text": "var(--sx-primary-hover)"
           }
         }
       }
     },
     "typography": {
-      "fontFamily": "var(--neo-font-family-base)",
-      "fontSize": "var(--neo-font-size-base)",
-      "lineHeight": "var(--neo-line-height-base)"
+      "fontFamily": "var(--sx-font-family-base)",
+      "fontSize": "var(--sx-font-size-base)",
+      "lineHeight": "var(--sx-line-height-base)"
     },
     "color": {
-      "background": "var(--neo-bg-primary)",
-      "text": "var(--neo-text-primary)"
+      "background": "var(--sx-bg-primary)",
+      "text": "var(--sx-text-primary)"
     }
   },
   "templateParts": [],
