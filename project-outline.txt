@@ -1,0 +1,1161 @@
+PROJECT OUTLINE: NEOMORPH — MODERN NEOMORPHIC WORDPRESS THEME
+
+==================================================
+1. PROJECT GOAL
+==================================================
+
+Build a modern hybrid WordPress theme called "Neomorph".
+
+The theme must combine:
+- Soft neomorphic UI design
+- Modern WordPress theme architecture
+- Redux Framework theme options as an external plugin
+- jQuery 4 on the frontend only
+- Bootstrap Icons only, no Bootstrap CSS or JS
+- Drag and drop header builder
+- Drag and drop footer builder
+- Global and per-page overrides
+- Custom sidebars
+- Dark mode
+- WooCommerce support with enable/disable option
+- AJAX partial page reload
+- Frontend inline editing for permitted users
+- Mini TinyMCE on frontend, full TinyMCE in backend
+- Custom login and signup pages
+- Built-in global and per-post SEO meta system
+- Clean, modular, DRY, secure, accessible, high-performance code
+
+This is not a full block theme.
+This is not a classic-only theme.
+This is a hybrid WordPress theme using PHP templates plus modern WordPress features.
+
+==================================================
+2. CORE DESIGN DIRECTION
+==================================================
+
+Design style:
+- Neomorphic / soft UI
+- Soft raised surfaces
+- Inset pressed states
+- Rounded corners
+- Gentle shadows
+- Low visual noise
+- Modern typography
+- Smooth hover and active states
+- Accessible contrast despite soft UI
+
+The design system must support:
+- Light mode
+- Dark mode
+- Auto/system mode
+- Manual toggle
+- Per-page dark mode override
+
+Neomorphic components must include states for:
+- Default
+- Hover
+- Focus
+- Active
+- Disabled
+- Loading
+- Error
+- Success
+
+==================================================
+3. TECHNOLOGY STACK
+==================================================
+
+Required:
+- WordPress latest
+- PHP 8.1+
+- JavaScript ES6+
+- jQuery 4 frontend only
+- Redux Framework 4.x as plugin
+- Bootstrap Icons latest, icons only
+- TinyMCE via WordPress core
+- WooCommerce compatibility optional but built-in
+- CSS variables
+- REST API
+- WordPress options API
+- WordPress post meta API
+- WordPress custom post types
+- WordPress transients/object cache where useful
+
+Not allowed:
+- Bootstrap CSS
+- Bootstrap JS
+- Tailwind
+- External UI frameworks
+- CDN runtime assets in production
+- Unnecessary third-party libraries
+- React unless required by WordPress core
+- Replacing WordPress admin jQuery with jQuery 4
+
+==================================================
+4. THEME TYPE
+==================================================
+
+Theme type:
+- Hybrid WordPress theme
+
+Use:
+- PHP template hierarchy
+- template-parts
+- theme.json
+- block patterns
+- editor styles
+- WordPress menus
+- WordPress widgets
+- WordPress sidebars
+- Redux theme panel
+- Custom drag and drop header/footer builders
+
+Do not:
+- Convert fully to block theme
+- Remove classic template structure
+- Depend on a page builder plugin
+
+==================================================
+5. PROJECT ARCHITECTURE
+==================================================
+
+Theme structure should be modular.
+
+Main folders:
+- assets/css
+- assets/js
+- assets/fonts
+- assets/images
+- assets/icons
+- assets/vendor/jquery
+- assets/vendor/bootstrap-icons
+- inc/
+- inc/Modules/
+- inc/TemplateTags/
+- inc/Redux/
+- inc/Builder/
+- inc/Ajax/
+- inc/FrontendEditor/
+- inc/Seo/
+- inc/Auth/
+- inc/WooCommerce/
+- template-parts/
+- templates/
+- redux/config/
+- docs/
+
+Architecture rules:
+- functions.php only loads bootstrap
+- Use PHP namespace Neomorph
+- Use global helper functions prefixed neomorph_
+- Use module classes with single responsibility
+- Use service container or kernel class
+- Use hooks and filters
+- Use template tags for reusable UI
+- Use config files for Redux sections
+- Use no duplicated logic
+- Use descriptive names
+- Use comments only for complex logic or why
+
+==================================================
+6. GLOBAL PREFIXES AND KEYS
+==================================================
+
+Theme slug:
+- neomorph
+
+Text domain:
+- neomorph
+
+PHP namespace:
+- Neomorph
+
+Function prefix:
+- neomorph_
+
+CSS class prefix:
+- neo-
+
+JS namespace:
+- window.Neomorph
+
+Redux opt_name:
+- neomorph_options
+
+REST namespace:
+- neomorph/v1
+
+Meta prefix:
+- _neomorph_
+
+Builder meta prefix:
+- _neo_builder_
+
+Custom post types:
+- neo_header
+- neo_footer
+- neo_sidebar
+
+==================================================
+7. CORE FEATURES
+==================================================
+
+The theme must include the following feature modules:
+
+1. Theme setup
+2. Asset pipeline
+3. Neomorphic design system
+4. UI component library
+5. Redux integration
+6. Dynamic CSS engine
+7. Template hierarchy
+8. Page/post meta system
+9. Custom sidebars
+10. Header builder
+11. Footer builder
+12. Dark mode
+13. Blog system
+14. WooCommerce integration
+15. AJAX partial reload
+16. AJAX comments
+17. Frontend inline editing
+18. TinyMCE integration
+19. Custom login/signup
+20. SEO meta system
+21. Performance optimization
+22. Security hardening
+23. Accessibility
+24. RTL and i18n
+25. Documentation and demo content
+
+==================================================
+8. NEOMORPHIC DESIGN SYSTEM
+==================================================
+
+Create a token-based design system using CSS variables.
+
+Tokens must include:
+- Background color
+- Surface color
+- Surface alt color
+- Text color
+- Muted text color
+- Primary color
+- Accent color
+- Success color
+- Warning color
+- Error color
+- Light shadow color
+- Dark shadow color
+- Radius scale
+- Spacing scale
+- Typography scale
+- Transition speed
+- Easing
+- Container width
+
+Shadow system:
+- Raised small
+- Raised medium
+- Raised large
+- Inset small
+- Inset medium
+- Hover shadow
+- Active shadow
+- Disabled shadow
+
+Dark mode:
+- Separate dark token set
+- Softer shadows for dark backgrounds
+- Maintain readable contrast
+- No flash of wrong theme on page load
+
+==================================================
+9. UI COMPONENT LIBRARY
+==================================================
+
+Build reusable components:
+- Button
+- Icon button
+- Card
+- Inset card
+- Input
+- Textarea
+- Select
+- Checkbox
+- Radio
+- Toggle
+- Badge
+- Alert
+- Tabs
+- Accordion
+- Pagination
+- Breadcrumb
+- Avatar
+- Spinner
+- Toast
+- Drawer
+- Modal
+- Dropdown
+- Section wrapper
+- Container
+- Grid
+- Spacer
+- Divider
+- Back to top
+- Preloader
+- Search form
+- Comment item
+- Post card
+- Product card
+- Title bar
+- Newsletter form
+- Login form
+- Signup form
+- SEO meta preview optional
+
+All components must be:
+- Responsive
+- Accessible
+- Dark mode aware
+- Token-based
+- Reusable through PHP template tags
+
+==================================================
+10. REDUX THEME PANEL
+==================================================
+
+Redux Framework must be used as an external plugin.
+
+Theme behavior:
+- If Redux is active, load full options panel
+- If Redux is inactive, show admin notice
+- Theme must still work using safe default options
+- Do not bundle Redux inside the theme
+
+Redux sections:
+- General
+- Neomorphic Style
+- Typography
+- Layout
+- Header
+- Footer
+- Blog
+- Page
+- WooCommerce
+- AJAX / Partial Reload
+- Frontend Editing
+- Dark Mode
+- Login/Signup
+- SEO
+- Custom Code
+- Performance
+- Backup / Import Export
+
+Redux rules:
+- All fields sanitized
+- All defaults defined
+- Custom code fields require unfiltered_html
+- Options documented in docs/options.md
+- Compiler hook regenerates dynamic CSS
+
+==================================================
+11. DYNAMIC CSS ENGINE
+==================================================
+
+Redux options must control design tokens and styles.
+
+Dynamic CSS must handle:
+- Colors
+- Shadows
+- Radius
+- Spacing
+- Typography
+- Layout width
+- Dark mode colors
+- WooCommerce accent styles if enabled
+
+Output strategy:
+- Critical tokens inline in head
+- Optional cached dynamic CSS file in uploads/neomorph
+- Use WP_Filesystem
+- Fallback to inline CSS if file writing fails
+- Regenerate on Redux save
+- Use version/hash cache busting
+- Remove old cached files
+
+==================================================
+12. TEMPLATE SYSTEM
+==================================================
+
+Create full WordPress template hierarchy.
+
+Root templates:
+- header.php
+- footer.php
+- index.php
+- page.php
+- single.php
+- archive.php
+- category.php
+- tag.php
+- author.php
+- date.php
+- taxonomy.php
+- search.php
+- 404.php
+- comments.php
+- sidebar.php
+- searchform.php
+- front-page.php
+
+Page templates:
+- Full Width
+- Landing
+- Left Sidebar
+- Right Sidebar
+- Blank
+- Login
+- Signup
+- Lost Password
+
+Template parts:
+- header
+- footer
+- navigation
+- mobile drawer
+- content card
+- content single
+- content page
+- content none
+- post meta
+- featured image
+- pagination
+- post navigation
+- breadcrumbs
+- title bar
+- comments list
+- comment form
+- sidebar
+- toast container
+- back to top
+- preloader
+
+Main AJAX containers:
+- #neo-main
+- #neo-comments
+- pagination wrappers
+- search results wrapper
+
+==================================================
+13. PAGE/POST META SYSTEM
+==================================================
+
+Each page/post can override global settings.
+
+Meta fields:
+- Layout template override
+- Content width override
+- Sidebar position
+- Custom sidebar
+- Header mode: global/custom
+- Custom header selection
+- Footer mode: global/custom
+- Custom footer selection
+- Title bar visibility
+- Breadcrumb visibility
+- Dark mode override
+- AJAX override
+- Frontend editing override
+- Custom body class
+- Custom CSS
+- Custom JS
+- Custom background override
+- SEO meta fields
+
+Rules:
+- Nonce verified
+- Capability checked
+- Sanitized
+- Registered with register_post_meta where appropriate
+- Fallback to Redux global options
+- Documented in docs/page-meta.md
+
+==================================================
+14. CUSTOM SIDEBARS
+==================================================
+
+Create dynamic sidebar system.
+
+Features:
+- Default widget areas
+- Custom sidebar CPT neo_sidebar
+- Assign custom sidebar per page/post
+- Assign sidebar in header/footer builder widget element
+- Fallback order:
+  1. Page meta sidebar
+  2. Template default sidebar
+  3. Global default sidebar
+
+Widget areas:
+- Primary sidebar
+- Footer columns
+- Mobile drawer
+- Header top optional
+- Custom dynamic sidebars
+
+==================================================
+15. HEADER BUILDER
+==================================================
+
+Build a drag and drop header builder similar in capability to Avada/The7.
+
+Header builder features:
+- Custom post type neo_header
+- Drag and drop admin UI
+- Row-based layout
+- Desktop/tablet/mobile views
+- Rows:
+  - Top
+  - Main
+  - Bottom
+  - Mobile
+- Elements:
+  - Logo
+  - Site title/tagline
+  - Menu
+  - Button
+  - Icon
+  - Search toggle
+  - Social icons
+  - Text/HTML
+  - Spacer
+  - Divider
+  - Dark mode toggle
+  - Widget area
+  - WooCommerce cart
+  - WooCommerce account link
+- Element settings modal
+- Responsive visibility
+- Sticky header settings
+- Transparent header settings
+- Shadow settings
+- Container width settings
+- Global default header
+- Per-page header override
+- Display conditions:
+  - Entire site
+  - Front page
+  - Blog page
+  - Singular post/page
+  - Post type
+  - Archive
+  - Taxonomy
+  - Search
+  - 404
+  - WooCommerce pages if enabled
+- Builder preview
+- Builder duplicate
+- Builder status publish/draft
+- Secure nonce and capability checks
+- Recursive sanitization
+- Documented JSON schema
+
+==================================================
+16. FOOTER BUILDER
+==================================================
+
+Build a drag and drop footer builder using same architecture as header builder.
+
+Footer builder features:
+- Custom post type neo_footer
+- Row-based layout
+- Rows:
+  - Top
+  - Main
+  - Bottom
+- Elements:
+  - Widget area
+  - Menu
+  - Social icons
+  - Copyright
+  - Text/HTML
+  - Image/logo
+  - Button
+  - Spacer
+  - Divider
+  - Payment icons
+  - Contact info
+  - Newsletter element
+- Responsive visibility
+- Global default footer
+- Per-page footer override
+- Display conditions
+- Secure sanitization
+- Cached rendering
+- Cache invalidation on save
+
+==================================================
+17. DARK MODE SYSTEM
+==================================================
+
+Dark mode must support:
+- Light default
+- Dark default
+- Auto by system
+- Manual visitor toggle
+- Logged-in user preference
+- Per-page override
+
+Resolution order:
+1. Page meta override
+2. Logged-in user preference
+3. Visitor localStorage preference
+4. Redux default
+5. System preference
+
+Requirements:
+- No flash of wrong theme
+- Save visitor preference in localStorage
+- Save logged-in user preference securely
+- Update toggle icon and aria state
+- Dispatch neo:theme:changed event
+- Dark mode support for WooCommerce components
+- Dark mode support for login/signup pages
+
+==================================================
+18. BLOG SYSTEM
+==================================================
+
+Blog features:
+- Archive grid/list layouts
+- Neomorphic post cards
+- Featured image
+- Category badge
+- Title
+- Excerpt
+- Meta date
+- Author
+- Comment count
+- Read more
+- Pagination
+- Single post layout
+- Author box
+- Related posts
+- Post navigation
+- Tags/categories
+- Sticky post styling
+- Password protected post styling
+- No results template
+- AJAX-ready pagination and content wrappers
+
+==================================================
+19. WOOCOMMERCE INTEGRATION
+==================================================
+
+WooCommerce support must be optional.
+
+Enable condition:
+- WooCommerce plugin active
+- Redux WooCommerce option enabled
+
+If disabled:
+- Do not load WooCommerce styles
+- Do not load WooCommerce scripts
+- Do not render WooCommerce builder elements
+- Do not cause fatal errors
+
+WooCommerce features:
+- Shop page layout
+- Product card
+- Product loop
+- Single product page
+- Product gallery
+- Product tabs/accordion
+- Related products
+- Upsells
+- Cross-sells
+- Sale badge
+- Out-of-stock badge
+- Rating stars
+- Add to cart button
+- Mini cart drawer
+- Cart page
+- Checkout page
+- Account dashboard
+- Orders
+- Downloads
+- Addresses
+- Account settings
+- Payment methods
+- Logout
+- WooCommerce notices
+- WooCommerce form styling
+- AJAX add to cart
+- Cart fragments
+- Cart count update
+- Mini cart partial reload
+
+==================================================
+20. AJAX PARTIAL RELOAD SYSTEM
+==================================================
+
+Build a P2-style partial reload experience.
+
+AJAX must support:
+- Internal page navigation
+- Posts
+- Pages
+- Comments
+- Pagination
+- Search results
+- Forms where appropriate
+- WooCommerce fragments where safe
+- Browser back/forward via History API
+
+AJAX behavior:
+- Intercept internal links
+- Load only main fragments
+- Replace #neo-main and related wrappers
+- Update document title
+- Update URL
+- Update body classes
+- Restore scroll position
+- Show loading indicator
+- Reinitialize UI modules after load
+- Cleanup listeners before replacement
+- Full page fallback if AJAX fails
+
+Skip AJAX for:
+- Admin links
+- Logout links
+- External links
+- File downloads
+- data-neo-no-ajax links
+- Unsafe WooCommerce flows if needed
+
+Documentation:
+- docs/ajax-events.md
+- docs/rest-api.md
+
+==================================================
+21. AJAX COMMENTS
+==================================================
+
+Comments must work without full page reload.
+
+Features:
+- AJAX comment submission
+- AJAX reply
+- AJAX pagination
+- AJAX load more comments
+- Comment moderation notice
+- Accessible comment form
+- Validation errors
+- Success/error toast
+- Server-rendered comment HTML
+- Nonce verification
+- Capability checks
+- Flood protection
+- Sanitized comment content
+- Guest comments according to WordPress settings
+- Comment edit integration for permitted users
+
+==================================================
+22. FRONTEND INLINE EDITING
+==================================================
+
+Permitted users can edit visible frontend content without going to backend.
+
+Editable content:
+- Post title
+- Post content
+- Post excerpt
+- Page title
+- Page content
+- Page excerpt
+- Comment content
+- Builder text/HTML elements
+- Widget text/title where permitted
+
+Editing behavior:
+- Edit mode toggle in admin bar
+- Optional floating edit button
+- Highlight editable regions
+- If user selects text inside editable region, show floating edit button
+- Clicking edit opens editor for that region
+- Mini TinyMCE editor on frontend
+- Save/cancel controls
+- Dirty state warning
+- Success/error toast
+- Replace edited region with server-rendered HTML
+
+Security:
+- REST nonce required
+- Permission checks required
+- Field whitelist required
+- Entity whitelist required
+- No arbitrary meta editing
+- No arbitrary post type editing unless enabled
+- No arbitrary HTML unless unfiltered_html
+- Revisions created for post edits where appropriate
+- Documented editable fields in docs/frontend-edit-fields.md
+
+==================================================
+23. TINYMCE INTEGRATION
+==================================================
+
+TinyMCE usage:
+- Frontend editing uses mini TinyMCE
+- Backend post editor uses full TinyMCE
+
+Frontend mini toolbar:
+- Bold
+- Italic
+- Underline if safe
+- Link
+- Unlink
+- Bullet list
+- Numbered list
+- Undo
+- Redo
+
+Backend editor:
+- Full TinyMCE toolbar
+- WordPress media support
+- Full formatting options where appropriate
+
+Rules:
+- Load frontend TinyMCE only for permitted users
+- Do not load TinyMCE when editing is disabled
+- Maintain accessibility and focus management
+
+==================================================
+24. CUSTOM LOGIN AND SIGNUP
+==================================================
+
+Create custom authentication pages.
+
+Features:
+- Custom login page template
+- Custom signup page template
+- Custom lost password page template if appropriate
+- Shortcodes:
+  - [neomorph_login]
+  - [neomorph_signup]
+  - [neomorph_lost_password]
+- Styled wp-login.php fallback
+- Neomorphic login/signup design
+- Dark mode support
+- Responsive layout
+- Accessible forms
+
+Login form:
+- Username or email
+- Password
+- Remember me
+- Lost password link
+- Signup link if registration enabled
+- Nonce verification
+- Safe internal redirect after login
+- Validation errors
+- Loading state
+- Disabled state
+
+Signup form:
+- Respect WordPress registration setting
+- Username
+- Email
+- Password
+- Confirm password
+- Optional name field
+- Honeypot spam protection
+- Nonce verification
+- Sanitized input
+- Validated email
+- Validated username
+- Password strength meter
+- Default role from Redux
+- Optional automatic login after registration
+- Safe redirect after registration
+- Success/error messages
+- Login link
+
+Security:
+- No open redirects
+- No weak passwords
+- No registration when disabled
+- No bypassing WordPress user APIs
+- No exposing sensitive user existence details unnecessarily
+- Capability checks where required
+
+Redux options:
+- Enable custom login page
+- Enable custom signup page
+- Login page selection
+- Signup page selection
+- Lost password page selection
+- Default registration role
+- Redirect after login
+- Redirect after registration
+- Enable automatic login after registration
+- Enable password strength meter
+- Show/hide remember me
+- Custom login logo
+- Custom login background
+- Custom login message
+- Enable styled wp-login.php fallback
+
+==================================================
+25. SEO META SYSTEM
+==================================================
+
+Build a built-in SEO meta system.
+
+Important:
+- Disable automatically if Yoast SEO, Rank Math, All in One SEO, or SEOPress is active
+- Provide Redux toggle to force theme SEO output only when no SEO plugin is detected
+
+Global SEO settings:
+- Enable/disable theme SEO meta
+- Meta title template
+- Title separator
+- Default meta description
+- Default social image
+- Default Twitter card type
+- Homepage custom title
+- Homepage custom description
+- Homepage social image
+- Global robots defaults
+- Open Graph defaults
+- Twitter defaults
+- Organization/site name
+- Organization logo
+- Social profile URLs
+- Enable basic schema markup
+- Enable article schema for posts
+- Enable product schema if WooCommerce enabled
+
+Per-post/per-page SEO fields:
+- Custom SEO title
+- Custom meta description
+- Custom canonical URL
+- Robots override
+- Open Graph image
+- Twitter image
+- Twitter card type
+- Focus keyword optional
+- Disable SEO meta for this post toggle
+
+SEO fallback logic:
+1. SEO title:
+   - Custom SEO title if set
+   - Otherwise post title plus site title/template
+   - Homepage uses homepage SEO title or site title
+
+2. Meta description:
+   - Custom meta description if set
+   - Otherwise post excerpt
+   - Otherwise first 20 to 30 words of post content, stripped of shortcodes/blocks
+   - Otherwise global default description
+
+3. Social image:
+   - Custom social image if set
+   - Otherwise featured image
+   - Otherwise first image inside post content
+   - Otherwise global default social image
+   - Otherwise custom logo if appropriate
+
+4. Canonical URL:
+   - Custom canonical if set
+   - Otherwise post permalink
+   - Homepage uses homepage URL
+   - Archives use archive URL
+   - Search uses safe search URL
+
+SEO output:
+- Meta description
+- Canonical link
+- Robots meta
+- Open Graph tags
+- Twitter tags
+- Article published/modified time where appropriate
+- Basic JSON-LD schema if enabled
+- Escaped output
+- Sanitized meta values
+- Safe image URL validation
+- Cache resolved first-image fallback where possible
+
+==================================================
+26. PERFORMANCE REQUIREMENTS
+==================================================
+
+Theme must be fast.
+
+Requirements:
+- Minified production assets
+- Conditional script loading
+- Defer non-critical scripts
+- Lazy load images
+- Responsive images
+- Preload critical font if enabled
+- Avoid unnecessary libraries
+- Cache builder output safely
+- Cache dynamic CSS safely
+- Avoid repeated expensive queries
+- Avoid duplicate logic
+- Skip AJAX caching for logged-in editors, cart, checkout, account
+- No render-blocking unnecessary assets
+- No console errors
+- No PHP notices with WP_DEBUG enabled
+
+==================================================
+27. SECURITY REQUIREMENTS
+==================================================
+
+All code must be secure.
+
+Requirements:
+- Escape all output
+- Sanitize all input
+- Validate all REST arguments
+- Nonce verification for forms/AJAX/REST where required
+- Capability checks for protected actions
+- Safe redirects only
+- No open redirect
+- No direct file access
+- No eval
+- No unsafe unserialize
+- No direct database queries when WordPress APIs are enough
+- No unescaped meta output
+- No arbitrary file writing except dynamic CSS with WP_Filesystem and safe fallback
+- No custom code execution for users without unfiltered_html
+- No frontend editing for unauthorized users
+- No registration bypass
+- No login bypass
+
+==================================================
+28. ACCESSIBILITY REQUIREMENTS
+==================================================
+
+Theme must be accessible.
+
+Requirements:
+- Readable contrast
+- Visible focus states
+- Keyboard accessible menus
+- Keyboard accessible drawers/modals/toggles
+- Focus trap in drawers/modals where needed
+- ESC close support
+- ARIA only where necessary
+- Proper heading hierarchy
+- Form labels
+- Error messages
+- Success messages
+- Loading states
+- Disabled states
+- Reduced motion support
+- Skip link
+- Semantic HTML
+- Accessible pagination
+- Accessible comments
+- Accessible login/signup forms
+- Accessible frontend editing UI
+
+==================================================
+29. INTERNATIONALIZATION AND RTL
+==================================================
+
+Requirements:
+- Text domain neomorph
+- All strings translatable
+- POT file generation support
+- RTL support
+- RTL CSS structure
+- No hardcoded untranslated strings
+- Date/time format respects WordPress settings
+
+==================================================
+30. DOCUMENTATION REQUIREMENTS
+==================================================
+
+Theme must include documentation.
+
+Required docs:
+- docs/feature-matrix.md
+- docs/file-manifest.md
+- docs/options.md
+- docs/page-meta.md
+- docs/builder-schema.md
+- docs/ajax-events.md
+- docs/rest-api.md
+- docs/frontend-edit-fields.md
+- docs/seo.md
+- docs/auth.md
+- docs/testing.md
+- docs/assumptions.md
+- docs/changelog.md
+
+Documentation must be updated whenever related features change.
+
+==================================================
+31. QUALITY RULES
+==================================================
+
+All code must be:
+- Clean
+- Efficient
+- Readable
+- Modular
+- Reusable
+- DRY
+- Single responsibility
+- Descriptive naming
+- Commented only where logic is complex or explains why
+- No placeholders
+- No TODOs
+- No pseudo-code
+- No missing files
+- No missing hooks
+- No missing escaping
+- No missing sanitization
+- No missing nonces
+- No missing permission checks
+- No missing fallbacks
+- No missing responsive behavior
+- No missing dark mode behavior
+- No missing accessibility states
+
+==================================================
+32. DEFINITION OF DONE
+==================================================
+
+The project is done when:
+
+- Theme installs and activates without errors
+- Redux plugin dependency works with fallback
+- All Redux options save correctly
+- Dynamic CSS updates correctly
+- Neomorphic design works in light and dark mode
+- Header builder works in admin and frontend
+- Footer builder works in admin and frontend
+- Global and per-page overrides work
+- Custom sidebars work
+- WooCommerce can be enabled/disabled cleanly
+- AJAX partial reload works for pages/posts/comments/pagination/search
+- Browser back/forward works with AJAX
+- Frontend editing works only for permitted users
+- Mini TinyMCE works on frontend
+- Full TinyMCE works in backend
+- Custom login page works
+- Custom signup page works
+- SEO meta outputs correctly
+- SEO fallbacks work correctly
+- First post image is used when featured image is missing
+- No PHP warnings/notices with WP_DEBUG enabled
+- No JS console errors
+- Theme passes reasonable Theme Check review
+- Accessibility keyboard tests pass
+- Mobile responsive tests pass
+- RTL tests pass
+- Documentation is complete
