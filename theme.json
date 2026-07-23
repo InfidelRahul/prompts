@@ -1,0 +1,183 @@
+{
+  "version": 0.4,
+  "$schema": "https://schemas.wp.org/trunk/theme.json",
+  "settings": {
+    "appearanceTools": true,
+    "color": {
+      "palette": [
+        {
+          "slug": "bg-primary",
+          "color": "#f0f2f5",
+          "name": "Background Primary"
+        },
+        {
+          "slug": "surface-primary",
+          "color": "#ffffff",
+          "name": "Surface Primary"
+        },
+        {
+          "slug": "primary",
+          "color": "#6c5ce7",
+          "name": "Primary"
+        },
+        {
+          "slug": "accent",
+          "color": "#00cec9",
+          "name": "Accent"
+        }
+      ],
+      "gradients": [],
+      "duotone": []
+    },
+    "layout": {
+      "contentSize": "800px",
+      "wideSize": "1200px"
+    },
+    "spacing": {
+      "scale": "8",
+      "spacingScale": {
+        "steps": 0
+      },
+      "spacingSizes": [
+        {
+          "slug": "xs",
+          "size": "0.25rem",
+          "name": "Extra Small"
+        },
+        {
+          "slug": "sm",
+          "size": "0.5rem",
+          "name": "Small"
+        },
+        {
+          "slug": "md",
+          "size": "1rem",
+          "name": "Medium"
+        },
+        {
+          "slug": "lg",
+          "size": "1.5rem",
+          "name": "Large"
+        },
+        {
+          "slug": "xl",
+          "size": "2rem",
+          "name": "Extra Large"
+        }
+      ]
+    },
+    "typography": {
+      "fluid": true,
+      "fontFamilies": [
+        {
+          "fontFamily": "'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif",
+          "slug": "base",
+          "name": "Inter"
+        }
+      ],
+      "fontSizes": [
+        {
+          "slug": "xs",
+          "size": "0.75rem",
+          "name": "Extra Small"
+        },
+        {
+          "slug": "sm",
+          "size": "0.875rem",
+          "name": "Small"
+        },
+        {
+          "slug": "base",
+          "size": "1rem",
+          "name": "Base"
+        },
+        {
+          "slug": "lg",
+          "size": "1.125rem",
+          "name": "Large"
+        },
+        {
+          "slug": "xl",
+          "size": "1.25rem",
+          "name": "Extra Large"
+        },
+        {
+          "slug": "2xl",
+          "size": "1.5rem",
+          "name": "2X Large"
+        },
+        {
+          "slug": "3xl",
+          "size": "2rem",
+          "name": "3X Large"
+        }
+      ]
+    },
+    "border": {
+      "radius": true,
+      "width": true,
+      "style": true,
+      "color": true
+    },
+    "shadow": {
+      "presets": []
+    },
+    "custom": {
+      "neomorphic": {
+        "shadows": {
+          "raised": "var(--neo-shadow-raised-md)",
+          "inset": "var(--neo-shadow-inset-md)"
+        }
+      }
+    }
+  },
+  "styles": {
+    "blocks": {
+      "core/button": {
+        "border": {
+          "radius": "var(--neo-radius-md)"
+        },
+        "css": "&:hover { box-shadow: var(--neo-shadow-hover); }"
+      },
+      "core/heading": {
+        "typography": {
+          "fontWeight": "600",
+          "lineHeight": "var(--neo-line-height-tight)"
+        }
+      },
+      "core/image": {
+        "border": {
+          "radius": "var(--neo-radius-lg)"
+        }
+      }
+    },
+    "elements": {
+      "button": {
+        "border": {
+          "radius": "var(--neo-radius-md)"
+        }
+      },
+      "link": {
+        "color": {
+          "text": "var(--neo-primary)"
+        },
+        ":hover": {
+          "color": {
+            "text": "var(--neo-primary-hover)"
+          }
+        }
+      }
+    },
+    "typography": {
+      "fontFamily": "var(--neo-font-family-base)",
+      "fontSize": "var(--neo-font-size-base)",
+      "lineHeight": "var(--neo-line-height-base)"
+    },
+    "color": {
+      "background": "var(--neo-bg-primary)",
+      "text": "var(--neo-text-primary)"
+    }
+  },
+  "templateParts": [],
+  "customTemplates": []
+}

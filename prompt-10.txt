@@ -1,0 +1,31 @@
+Build the dynamic CSS engine.
+
+Requirements:
+- Convert Redux options into CSS variables and component styles
+- Support light and dark tokens
+- Output critical dynamic tokens inline in head early
+- Optionally generate cached dynamic CSS file in uploads/neomorph
+- Use WP_Filesystem when writing files
+- If file writing fails, fallback to inline CSS
+- Use hash-based filename or version query for cache busting
+- Regenerate CSS when Redux options are saved
+- Regenerate CSS when relevant theme mods or builder settings change if applicable
+- Clean old dynamic CSS files
+- Include dynamic controls for:
+  - colors
+  - shadows
+  - radius
+  - spacing
+  - typography
+  - layout width
+  - dark mode colors
+  - WooCommerce component accents if enabled
+- Do not output unsafe CSS from custom code in this engine except through dedicated custom CSS option sanitized appropriately
+- Document compiler hooks in docs/options.md
+
+At the end provide:
+- Changed files
+- Dynamic CSS flow explanation
+- Fallback checklist
+- Performance checklist
+- Feature matrix update

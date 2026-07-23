@@ -1,0 +1,43 @@
+Implement Redux Framework integration as an external plugin dependency.
+
+Requirements:
+- Do not bundle Redux inside the theme
+- Check if Redux Framework plugin is active
+- If inactive:
+  - show admin notice with install/activate guidance
+  - theme must still load using safe default options
+- Create option helper:
+  - neomorph_option( $key, $default = null )
+  - support nested keys using dot notation
+- Create default options config file
+- Create Redux config loader class
+- Use opt_name neomorph_options
+- Use Redux only in wp-admin
+- Create section architecture with separate config files:
+  - redux/config/general.php
+  - redux/config/neomorphic.php
+  - redux/config/typography.php
+  - redux/config/layout.php
+  - redux/config/header.php
+  - redux/config/footer.php
+  - redux/config/blog.php
+  - redux/config/page.php
+  - redux/config/woocommerce.php
+  - redux/config/ajax.php
+  - redux/config/frontend-editing.php
+  - redux/config/dark-mode.php
+  - redux/config/custom-code.php
+  - redux/config/performance.php
+  - redux/config/backup.php
+- Create sanitize helpers
+- Create permission checks for custom code fields requiring unfiltered_html
+- Ensure Redux import/export works
+- Ensure compiler hook can trigger dynamic CSS regeneration later
+
+Do not add all field details yet if too large, but create the complete section architecture and core loading system.
+
+At the end provide:
+- Changed files
+- Redux dependency behavior checklist
+- Fallback behavior checklist
+- Feature matrix update

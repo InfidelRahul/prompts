@@ -1,0 +1,43 @@
+Build the frontend editing user interface.
+
+Requirements:
+- Load frontend editing only for permitted users and when enabled
+- Add edit mode toggle:
+  - admin bar item
+  - optional floating button controlled by Redux
+- When edit mode is enabled:
+  - highlight editable regions
+  - show edit affordance
+  - support selected text editing
+- Selection behavior:
+  - if user selects text inside an editable region, show floating edit button
+  - clicking edit opens the editor for that editable region
+  - if no selection, allow click or double-click based on accessible fallback
+- Use TinyMCE inline mini editor on frontend
+- Mini toolbar:
+  - bold
+  - italic
+  - underline if safe
+  - link
+  - unlink
+  - bullist
+  - numlist
+  - undo
+  - redo
+- Backend post editor must use full TinyMCE configuration
+- Save via REST endpoints from Prompt 22
+- Show save/cancel controls
+- Show dirty state warning
+- Show success/error toast
+- Replace edited region with server-rendered HTML after save
+- Keep focus accessible after save/cancel
+- Do not load TinyMCE for unauthorized users
+- Do not allow editing when Redux or page meta disables it
+- Document UI states in docs/frontend-edit-fields.md
+
+At the end provide:
+- Changed files
+- Frontend edit UX checklist
+- Permission checklist
+- TinyMCE checklist
+- Feature matrix update

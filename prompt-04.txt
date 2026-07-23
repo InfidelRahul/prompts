@@ -1,0 +1,77 @@
+Build the neomorphic design token system and base CSS.
+
+Requirements:
+- Create CSS token architecture using CSS variables
+- Light and dark token sets on html[data-theme="light"] and html[data-theme="dark"]
+- Tokens must include:
+  - background
+  - surface
+  - surface alt
+  - text
+  - muted text
+  - primary
+  - primary hover
+  - accent
+  - success
+  - warning
+  - error
+  - shadow light
+  - shadow dark
+  - radius small
+  - radius medium
+  - radius large
+  - radius pill
+  - spacing scale
+  - font family
+  - font sizes
+  - font weights
+  - line heights
+  - letter spacing
+  - transition speed
+  - easing
+  - container width
+- Create shadow formulas for:
+  - raised small
+  - raised medium
+  - raised large
+  - inset small
+  - inset medium
+  - hover
+  - active
+  - disabled
+- Create base styles:
+  - reset/normalize
+  - body
+  - typography
+  - headings
+  - paragraphs
+  - links
+  - lists
+  - tables
+  - forms base
+  - images
+  - figure
+  - blockquote
+  - code
+  - hr
+  - screen-reader-text
+  - skip-link
+  - container
+  - section spacing
+  - grid helpers
+- Create accessibility rules:
+  - focus-visible
+  - reduced motion
+  - high contrast helper
+  - visible focus rings
+- Create RTL support structure
+- Create editor base styles for block editor
+- Do not build full components yet
+
+All CSS must be modular and avoid duplication.
+
+At the end provide:
+- Changed files
+- Token documentation update
+- Accessibility checklist
+- Feature matrix update
