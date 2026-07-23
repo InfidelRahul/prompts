@@ -1,0 +1,42 @@
+Build the backend system for frontend inline editing.
+
+Requirements:
+- Create REST routes under neomorph/v1 for frontend editing
+- Supported editable entities:
+  - post title
+  - post content
+  - post excerpt
+  - page title
+  - page content
+  - page excerpt
+  - comment content
+  - builder text/HTML elements where permitted
+  - widget text/title where permitted
+- Each editable field must be whitelisted server-side
+- Permission rules:
+  - post/page: current_user_can edit_post for that item
+  - comment: current_user_can edit_comment or appropriate moderation capability
+  - builder elements: current_user_can edit_theme_options
+  - widget text: current_user_can edit_theme_options
+  - custom HTML: current_user_can unfiltered_html
+- Use WP REST nonce
+- Return WP_Error for unauthorized or invalid requests
+- Sanitize saved values:
+  - title: sanitize_text_field
+  - excerpt: sanitize_textarea_field
+  - content: wp_kses_post
+  - comment: wp_kses with allowed comment HTML
+  - builder text: wp_kses_post or wp_kses depending on field
+  - HTML field: wp_kses_post plus unfiltered_html check
+- Create revision before saving post content/title where appropriate
+- Return rendered HTML for the saved field
+- Do not allow arbitrary meta keys
+- Do not allow arbitrary post types unless enabled in Redux
+- Do not allow editing locked or non-editable content
+- Document editable fields and permissions in docs/frontend-edit-fields.md and docs/rest-api.md
+
+At the end provide:
+- Changed files
+- REST security checklist
+- Field whitelist documentation
+- Feature matrix update

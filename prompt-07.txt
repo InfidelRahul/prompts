@@ -1,0 +1,62 @@
+Implement Redux fields for core design and layout settings.
+
+Sections to complete:
+1. General
+   - logo
+   - retina logo optional
+   - favicon
+   - site layout width
+   - content width
+   - preloader toggle
+   - back to top toggle
+   - breadcrumb toggle
+   - scroll behavior
+
+2. Neomorphic Style
+   - background color
+   - surface color
+   - surface alt color
+   - primary color
+   - accent color
+   - text color
+   - muted text color
+   - shadow intensity
+   - radius scale
+   - spacing scale
+   - border softness
+   - hover depth
+   - active inset depth
+   - component style presets if useful
+
+3. Typography
+   - body font
+   - heading font
+   - menu font
+   - button font
+   - font sizes
+   - line heights
+   - letter spacing
+   - font weights
+   - Google fonts support through Redux typography fields
+
+4. Layout
+   - container width
+   - sidebar width
+   - grid gap
+   - section spacing
+   - default sidebar position
+   - page title visibility
+   - content layout presets
+
+Requirements:
+- All fields must have sanitize callbacks
+- All fields must have defaults
+- All fields must be documented in docs/options.md
+- Use field IDs that are predictable and prefixed
+- Do not create dynamic CSS output yet unless needed for compiler preparation
+
+At the end provide:
+- Changed files
+- Option documentation update
+- Test checklist for saving options
+- Feature matrix update

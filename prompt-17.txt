@@ -1,0 +1,31 @@
+Build the complete dark mode system.
+
+Requirements:
+- Support modes:
+  - light
+  - dark
+  - auto by system
+  - manual visitor toggle
+- Resolution order:
+  1. per-page meta override
+  2. logged-in user preference
+  3. localStorage visitor preference
+  4. Redux default
+  5. system preference
+- Add small inline script in head before CSS paint to set html data-theme without flash
+- Create frontend toggle component
+- Save visitor preference in localStorage
+- Save logged-in user preference via REST or admin-ajax with nonce and capability
+- Update CSS variables when theme changes
+- Dispatch neo:theme:changed event
+- Update toggle icon and aria-pressed state
+- Support dark mode in WooCommerce components
+- Support dark mode in block editor frontend styles where relevant
+- Do not cause FOUC
+- Document storage keys in docs/options.md
+
+At the end provide:
+- Changed files
+- Dark mode resolution checklist
+- Accessibility checklist
+- Feature matrix update

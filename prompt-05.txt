@@ -1,0 +1,73 @@
+Build the reusable neomorphic UI component library.
+
+Create CSS and PHP template tags for reusable components.
+
+Required components:
+- button
+- icon button
+- card
+- inset card
+- input
+- textarea
+- select
+- checkbox
+- radio
+- toggle
+- badge
+- alert
+- tooltip helper if needed
+- tabs
+- accordion
+- pagination
+- breadcrumb
+- avatar
+- spinner/loader
+- toast
+- drawer
+- modal
+- dropdown
+- section wrapper
+- container
+- grid
+- spacer
+- divider
+- back to top
+- preloader
+- search form
+- comment item
+- post card
+- product card placeholder structure
+
+Requirements:
+- Each component must have states:
+  - default
+  - hover
+  - focus
+  - active
+  - disabled
+  - loading where relevant
+  - error/success where relevant
+- Components must use design tokens only
+- Components must be responsive
+- Components must be accessible
+- Drawers and modals must support focus trap and ESC close
+- Toasts must support aria-live
+- Buttons must have proper type attribute
+- Inputs must support labels and help text
+- Create PHP template tags in inc/TemplateTags or equivalent:
+  - neomorph_button()
+  - neomorph_card()
+  - neomorph_input()
+  - neomorph_alert()
+  - neomorph_badge()
+  - neomorph_pagination()
+  - neomorph_breadcrumb()
+  - neomorph_toast_container()
+- All template tags must escape output and accept args with wp_parse_args
+- Do not duplicate markup across templates
+
+At the end provide:
+- Changed files
+- Component usage examples
+- Accessibility checklist
+- Feature matrix update

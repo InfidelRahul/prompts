@@ -1,0 +1,39 @@
+Build the complete blog presentation system.
+
+Requirements:
+- Archive layouts:
+  - grid
+  - list
+  - masonry-like CSS grid if appropriate
+- Post card component with:
+  - featured image
+  - category badge
+  - title
+  - excerpt
+  - meta date
+  - author
+  - comment count
+  - read more
+- Single post layout:
+  - title bar
+  - featured image
+  - content
+  - post meta
+  - tags/categories
+  - author box
+  - related posts
+  - post navigation
+- Support Redux blog options
+- Support page meta overrides where relevant
+- Support sticky post styling
+- Support password protected post styling
+- Support no results template
+- Support accessible pagination
+- Prepare pagination and content wrappers for AJAX replacement
+- Do not implement AJAX router yet, but include data attributes and wrapper IDs
+
+At the end provide:
+- Changed files
+- Blog feature checklist
+- Accessibility checklist
+- Feature matrix update

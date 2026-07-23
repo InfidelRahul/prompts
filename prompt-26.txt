@@ -1,0 +1,54 @@
+Build the demo front page and release documentation.
+
+Requirements:
+- Create front-page.php demo layout using theme components
+- Demo sections:
+  - hero
+  - stats
+  - features
+  - showcase
+  - blog posts
+  - WooCommerce featured products if Woo enabled
+  - testimonials
+  - newsletter
+  - footer CTA if needed
+- Use neomorphic components
+- Use local demo images or placeholder images with proper licensing
+- Use demo content that can be replaced by user
+- Create block patterns for:
+  - hero
+  - features
+  - CTA
+  - testimonials
+  - blog grid
+  - contact/newsletter
+- Create screenshot.png guidance or placeholder instructions
+- Complete README.md:
+  - installation
+  - Redux plugin requirement
+  - jQuery 4 note
+  - Bootstrap Icons note
+  - WooCommerce enable/disable
+  - header/footer builder usage
+  - frontend editing usage
+  - AJAX partial reload usage
+  - dark mode usage
+- Complete docs/changelog.md for version 1.0.0
+- Create release checklist:
+  - Theme Check
+  - PHPCS
+  - ESLint
+  - Stylelint
+  - accessibility tests
+  - WooCommerce tests
+  - AJAX tests
+  - frontend editing tests
+  - dark mode tests
+  - RTL tests
+  - mobile tests
+
+At the end provide:
+- Changed files
+- Demo content checklist
+- Release readiness checklist
+- Final feature matrix with all features marked Done or Blocked

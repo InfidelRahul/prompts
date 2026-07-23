@@ -1,0 +1,40 @@
+Build the footer builder completely.
+
+Requirements:
+- Create CPT neo_footer
+- Use same builder architecture as header where possible to stay DRY
+- Reuse builder base classes, sanitizers, conditions, and admin UI patterns
+- Footer rows:
+  - top
+  - main
+  - bottom
+- Footer elements:
+  - widget area
+  - menu
+  - social icons
+  - copyright
+  - text/HTML
+  - image/logo
+  - button
+  - spacer
+  - divider
+  - payment icons
+  - contact info
+  - newsletter placeholder element
+- Support drag & drop admin UI
+- Support conditions
+- Support per-page footer override
+- Support global default footer from Redux
+- Support responsive visibility
+- Support widget area selection from custom sidebars
+- Sanitize all data recursively
+- Cache rendered footer output
+- Invalidate cache on save
+- Document footer schema in docs/builder-schema.md
+
+At the end provide:
+- Changed files
+- Footer builder test checklist
+- Condition checklist
+- Cache checklist
+- Feature matrix update

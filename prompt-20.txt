@@ -1,0 +1,55 @@
+Build WooCommerce cart, checkout, account, and mini cart systems.
+
+Requirements:
+- Mini cart drawer:
+  - opens on add to cart
+  - accessible focus trap
+  - ESC close
+  - overlay click close
+  - item list
+  - quantity
+  - remove item
+  - subtotal
+  - view cart button
+  - checkout button
+  - empty state
+- AJAX add to cart:
+  - use WooCommerce AJAX endpoints
+  - update cart count
+  - update mini cart fragments
+  - show toast
+  - handle errors
+  - support simple products first, variation products where possible
+- Cart page:
+  - neomorphic table/card layout
+  - quantity controls
+  - coupon field
+  - totals panel
+  - cross-sells
+  - empty cart state
+- Checkout page:
+  - styled billing/shipping fields
+  - styled payment methods
+  - order review panel
+  - terms/privacy checkboxes
+  - place order button
+  - WooCommerce validation notices
+- Account area:
+  - dashboard cards
+  - orders
+  - downloads
+  - addresses
+  - account settings
+  - payment methods
+  - logout
+  - neomorphic account navigation
+- Use WooCommerce fragments where appropriate
+- Ensure all WooCommerce AJAX works with partial reload system later
+- Ensure no WooCommerce assets load when Woo disabled
+
+At the end provide:
+- Changed files
+- Cart/checkout/account test checklist
+- AJAX fragment checklist
+- Accessibility checklist
+- Feature matrix update
