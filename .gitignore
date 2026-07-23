@@ -1,36 +1,3 @@
-```
-# Dependencies
-vendor/
-node_modules/
+The file changes consist only of text/prompt files (`.txt` files) being deleted and a modified `.gitignore` file. No compiled artifacts, dependencies, or temporary files are present in the changes, so no additional ignore rules are needed.
 
-# Build artifacts
-dist/
-build/
-*.min.js
-*.min.css
-
-# Logs
-*.log
-
-# Environment
-.env
-.env.local
-.env.*
-
-# Editor/IDE
-.vscode/
-.idea/
-*.swp
-*.swo
-*.tmp
-
-# OS
-.DS_Store
-Thumbs.db
-
-# Cache
-__pycache__/
-*.pyc
-*.pyo
-.Python
-```
+(empty - no output)

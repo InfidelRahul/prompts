@@ -1,8 +1,0 @@
-Continue exactly where you stopped.
-
-Rules:
-- Do not repeat already completed files.
-- Do not summarize unless asked.
-- Output the next unfinished file using FILE: path format.
-- Keep following the Project Constitution.
-- If you stopped inside a file, continue from the exact next line and clearly mark that it is a continuation.
