@@ -2,13 +2,13 @@
 /**
  * Design System Module for Speedx Theme
  *
- * Registers the neomorphic design system and CSS variables.
+ * Registers the speedx design system and CSS variables.
  *
  * @package Speedx
  * @since 1.0.0
  */
 
-namespace Neomorph\Modules;
+namespace Speedx\Modules;
 
 // Prevent direct access.
 if ( ! defined( 'ABSPATH' ) ) {
@@ -35,7 +35,7 @@ class Design_System {
 	 */
 	public function output_css_variables() {
 		?>
-<style id="neomorph-tokens">
+<style id="speedx-tokens">
 :root {
 	/* Colors - Light Mode */
 	--neo-bg-primary: #f0f2f5;
@@ -188,7 +188,7 @@ body {
 	}
 }
 ';
-		wp_add_inline_style( 'neomorph-style', $critical_css );
+		wp_add_inline_style( 'speedx-style', $critical_css );
 	}
 
 	/**

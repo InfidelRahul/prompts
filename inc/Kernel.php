@@ -9,7 +9,7 @@
  * @since 1.0.0
  */
 
-namespace Neomorph;
+namespace Speedx;
 
 // Prevent direct access.
 if ( ! defined( 'ABSPATH' ) ) {
@@ -80,12 +80,12 @@ class Kernel {
 		$this->modules['design']       = new Modules\Design_System();
 		
 		// Optional modules (loaded conditionally).
-		if ( neomorph_is_redux_active() ) {
+		if ( speedx_is_redux_active() ) {
 			$this->modules['redux'] = new Redux\Config();
 		}
 		
 		// WooCommerce module (loaded if enabled).
-		if ( neomorph_is_woocommerce_enabled() ) {
+		if ( speedx_is_woocommerce_enabled() ) {
 			$this->modules['woocommerce'] = new WooCommerce\Integration();
 		}
 	}

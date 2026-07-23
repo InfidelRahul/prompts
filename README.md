@@ -1,10 +1,10 @@
 # Speedx Theme
 
-A modern neomorphic hybrid WordPress theme combining soft UI design with clean architecture.
+A modern speedx hybrid WordPress theme combining soft UI design with clean architecture.
 
 ## Features
 
-- 🎨 **Neomorphic Design System** - Soft UI with raised and inset shadows
+- 🎨 **Speedxic Design System** - Soft UI with raised and inset shadows
 - 🌓 **Dark Mode** - Light, dark, and auto modes with per-page overrides
 - 🛠️ **Redux Framework** - Comprehensive theme options panel (plugin required)
 - 🏗️ **Drag & Drop Builders** - Header and footer builders (coming soon)

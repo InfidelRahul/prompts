@@ -2,7 +2,7 @@
 /**
  * PSR-4 Autoloader for Speedx Theme
  *
- * Loads classes from the Neomorph namespace mapped to the inc/ directory.
+ * Loads classes from the Speedx namespace mapped to the inc/ directory.
  *
  * @package Speedx
  * @since 1.0.0
@@ -14,19 +14,19 @@ if ( ! defined( 'ABSPATH' ) ) {
 }
 
 /**
- * Register the autoloader for Neomorph namespace.
+ * Register the autoloader for Speedx namespace.
  *
- * Maps Neomorph\* classes to files in the inc/ directory.
- * Example: Neomorph\Kernel -> inc/Kernel.php
- *          Neomorph\Modules\Setup -> inc/Modules/Setup.php
+ * Maps Speedx\* classes to files in the inc/ directory.
+ * Example: Speedx\Kernel -> inc/Kernel.php
+ *          Speedx\Modules\Setup -> inc/Modules/Setup.php
  */
 spl_autoload_register(
 	function ( $class ) {
 		// Define the namespace prefix.
-		$prefix = 'Neomorph\\';
+		$prefix = 'Speedx\\';
 		
 		// Define the base directory for the namespace.
-		$base_dir = NEOMORPH_DIR . '/inc/';
+		$base_dir = SPEEDX_DIR . '/inc/';
 		
 		// Check if the class uses the namespace prefix.
 		$len = strlen( $prefix );

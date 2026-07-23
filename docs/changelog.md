@@ -16,14 +16,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   
 - **Bootstrap System**
   - `inc/theme-bootstrap.php` - Main bootstrap file with constants
-  - `inc/class-autoloader.php` - PSR-4 autoloader for Neomorph namespace
+  - `inc/class-autoloader.php` - PSR-4 autoloader for Speedx namespace
   - `inc/helpers.php` - Global helper functions (17 helpers)
   - `inc/Kernel.php` - Singleton kernel class for module coordination
 
 - **Modules**
-  - `Neomorph\Modules\Setup` - Theme setup, menus, image sizes
-  - `Neomorph\Modules\Assets` - CSS/JS asset enqueuing
-  - `Neomorph\Modules\Design_System` - CSS variables and design tokens
+  - `Speedx\Modules\Setup` - Theme setup, menus, image sizes
+  - `Speedx\Modules\Assets` - CSS/JS asset enqueuing
+  - `Speedx\Modules\Design_System` - CSS variables and design tokens
 
 - **Design System**
   - Light mode color tokens
@@ -56,14 +56,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   - Social links menu
 
 - **Image Sizes**
-  - neo-card (400x300)
-  - neo-card-large (800x600)
-  - neo-hero (1920x800)
-  - neo-hero-small (1200x500)
-  - neo-product (600x600)
-  - neo-product-thumb (150x150)
-  - neo-thumb (200x200)
-  - neo-avatar (100x100)
+  - sx-card (400x300)
+  - sx-card-large (800x600)
+  - sx-hero (1920x800)
+  - sx-hero-small (1200x500)
+  - sx-product (600x600)
+  - sx-product-thumb (150x150)
+  - sx-thumb (200x200)
+  - sx-avatar (100x100)
 
 - **Asset Pipeline**
   - jQuery 4.x frontend (local)
@@ -79,7 +79,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   - ARIA-ready components
 
 - **Internationalization**
-  - Text domain: `neomorph`
+  - Text domain: `speedx`
   - Translation functions in helpers
   - RTL support prepared
   - Language directory created
