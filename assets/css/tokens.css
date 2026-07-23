@@ -1,0 +1,16 @@
+/**
+ * Speedx Theme - Design Tokens
+ *
+ * CSS custom properties for the neomorphic design system.
+ * This file is loaded first and provides all design tokens.
+ *
+ * @package Speedx
+ * @since 1.0.0
+ */
+
+/* Tokens are output dynamically by Design_System module in <head> */
+/* This file serves as a reference and fallback */
+
+:root {
+	/* See inc/Modules/Design_System.php for dynamic token output */
+}

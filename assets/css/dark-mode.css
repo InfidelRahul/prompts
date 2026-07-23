@@ -1,0 +1,16 @@
+/**
+ * Speedx Theme - Dark Mode
+ *
+ * Dark mode styles and overrides.
+ * Tokens are applied via data-theme attribute.
+ *
+ * @package Speedx
+ * @since 1.0.0
+ */
+
+/* Dark mode component styles will be added in future prompts */
+/* Token definitions are in Design_System module */
+
+[data-theme="dark"] {
+	/* Dark mode is handled by CSS variables from Design_System */
+}

@@ -1,0 +1,42 @@
+/*
+Theme Name: Speedx
+Theme URI: https://github.com/InfidelRahul/speedx
+Author: Infidel Rahul
+Author URI: https://github.com/InfidelRahul
+Description: A modern neomorphic hybrid WordPress theme combining soft UI design with clean architecture. Features drag-and-drop header/footer builders, dark mode, AJAX partial reload, frontend inline editing, WooCommerce support, and Redux Framework integration.
+Version: 1.0.0
+Requires at least: 6.4
+Tested up to: 6.7
+Requires PHP: 8.1
+License: GNU General Public License v2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: neomorph
+Domain Path: /languages
+Tags: neomorphic, dark-mode, ajax, woocommerce, redux-framework, header-builder, footer-builder, accessibility-ready, blog, custom-menu, featured-images, threaded-comments, translation-ready
+
+Speedx is a hybrid WordPress theme that uses PHP templates combined with modern WordPress features.
+It is not a full block theme and not a classic-only theme.
+
+This theme uses:
+- Neomorphic design system with soft UI elements
+- Redux Framework as external plugin for theme options
+- jQuery 4 on frontend only (WordPress core jQuery in admin)
+- Bootstrap Icons only (no Bootstrap CSS/JS)
+- Custom drag-and-drop header and footer builders
+- AJAX partial page reload
+- Frontend inline editing with mini TinyMCE
+- Built-in SEO meta system
+- Optional WooCommerce support
+
+Copyright (C) 2025 Infidel Rahul
+
+This program is free software; you can redistribute it and/or modify
+it under the terms of the GNU General Public License as published by
+the Free Software Foundation; either version 2 of the License, or
+(at your option) any later version.
+
+This program is distributed in the hope that it will be useful,
+but WITHOUT ANY WARRANTY; without even the implied warranty of
+MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+GNU General Public License for more details.
+*/
